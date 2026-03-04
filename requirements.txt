@@ -1,0 +1,31 @@
+# Last Curb - Real-Time Parking Detection System
+# Dependencies
+
+# YOLO and Computer Vision
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Image Processing
+scikit-image>=0.21.0  # For SSIM (structural_similarity)
+Pillow>=10.0.0
+
+# Machine Learning / Clustering
+scikit-learn>=1.3.0  # For DBSCAN clustering
+
+# Data Processing
+pandas>=2.0.0
+
+# Web/API
+requests>=2.31.0
+
+# Mapping / Visualization
+folium>=0.14.0
+
+# Date/Time Utilities
+python-dateutil>=2.8.0
+
+# Optional: For webhook/email alerts
+# Uncomment if you plan to use these features
+# twilio  # For SMS alerts
+# sendgrid  # For email via SendGrid
