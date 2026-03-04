@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-02-27T00:27:12.812794",
+  "cameras": [
+    {
+      "camera_id": "9bd74b87-32d1-4767-8081-86a2e83f28f2",
+      "name": "12 Ave @ 42 St",
+      "area": "Manhattan",
+      "latitude": 40.761978792937,
+      "longitude": -74.0010637153985,
+      "spots": [
+        {
+          "spot_id": 1,
+          "state": "OPEN",
+          "since": "2026-02-26T23:02:05.186802",
+          "center": [
+            115.62860815865653,
+            146.55291475568498
+          ],
+          "turnover_rate": 5.0
+        }
+      ],
+      "open_count": 1,
+      "total_count": 1
+    }
+  ]
+}

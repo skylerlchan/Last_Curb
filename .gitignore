@@ -3,6 +3,7 @@ models/*.pt
 
 # Generated outputs
 output/
+!output/spot_status.json
 
 # Downloaded images
 nyc_traffic_images/
